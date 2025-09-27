@@ -1,0 +1,89 @@
+---
+title: Tennistastic Mobile App
+description: Dokumentation und Anleitung für die Tennistastic Mobile-Anwendung
+---
+
+# Tennistastic Web App
+
+Die Tennistastic Web App ist die browserbasierte Version unserer Plattform, die es Benutzern ermöglicht, alle Funktionen von Tennistastic über jeden modernen Webbrowser zu nutzen, ohne eine separate Anwendung installieren zu müssen.
+
+## Hauptfunktionen
+
+- **Responsive Design:** Optimiert für Desktop, Tablet und Mobilgeräte
+- **Platzbuchung:** Einfache und schnelle Buchung von Tennisplätzen
+- **Benutzerprofil:** Verwaltung persönlicher Daten und Präferenzen
+- **Spielersuche:** Finden von Spielpartnern in Ihrer Nähe
+- **Turnierorganisation:** Teilnahme an und Organisation von Turnieren
+
+## Zugriff auf die Mobile App
+
+### Mobile Apps herunterladen
+
+Laden Sie die Tennistastic App direkt aus den App Stores herunter:
+
+<div style={{ display: 'flex', flexDirection: 'column', gap: '20px', alignItems: 'center', margin: '20px 0' }}>
+  
+  {/* App Store Buttons */}
+  <div style={{ display: 'flex', gap: '15px', flexWrap: 'wrap', justifyContent: 'center' }}>
+    <a href="https://apps.apple.com/de/app/tennistastic/id6503213013" target="_blank" rel="noopener noreferrer">
+      <img 
+        src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" 
+        alt="Download on the App Store" 
+        style={{ height: '60px', width: 'auto' }}
+      />
+    </a>
+    <a href="https://play.google.com/store/apps/details?id=com.tennistastic.app" target="_blank" rel="noopener noreferrer">
+      <img 
+        src="https://play.google.com/intl/en_us/badges/static/images/badges/de_badge_web_generic.png" 
+        alt="Jetzt bei Google Play" 
+        style={{ height: '60px', width: 'auto' }}
+      />
+    </a>
+  </div>
+
+  {/* QR Codes */}
+  <div style={{ display: 'flex', gap: '30px', flexWrap: 'wrap', justifyContent: 'center', marginTop: '20px' }}>
+    <div style={{ textAlign: 'center' }}>
+      <h4 style={{ marginBottom: '10px', fontSize: '14px' }}>iOS App Store</h4>
+      <img 
+        src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSJ3aGl0ZSIvPgo8IS0tIFNpbXBsZSBRUiBDb2RlIHBsYWNlaG9sZGVyIC0tPgo8cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiLz4KPHRleHQgeD0iNjAiIHk9IjY1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LWZhbWlseT0iQXJpYWwiPmlPUyBBcHA8L3RleHQ+Cjwvc3ZnPgo=" 
+        alt="QR Code für iOS App" 
+        style={{ width: '120px', height: '120px', border: '1px solid #ddd' }}
+      />
+      <p style={{ fontSize: '12px', marginTop: '5px', color: '#666' }}>QR-Code scannen für iOS</p>
+    </div>
+    
+    <div style={{ textAlign: 'center' }}>
+      <h4 style={{ marginBottom: '10px', fontSize: '14px' }}>Google Play Store</h4>
+      <img 
+        src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSJ3aGl0ZSIvPgo8IS0tIFNpbXBsZSBRUiBDb2RlIHBsYWNlaG9sZGVyIC0tPgo8cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiLz4KPHRleHQgeD0iNjAiIHk9IjYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LWZhbWlseT0iQXJpYWwiPkFuZHJvaWQ8L3RleHQ+Cjx0ZXh0IHg9IjYwIiB5PSI3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZm9udC1mYW1pbHk9IkFyaWFsIj5BcHA8L3RleHQ+Cjwvc3ZnPgo=" 
+        alt="QR Code für Android App" 
+        style={{ width: '120px', height: '120px', border: '1px solid #ddd' }}
+      />
+      <p style={{ fontSize: '12px', marginTop: '5px', color: '#666' }}>QR-Code scannen für Android</p>
+    </div>
+  </div>
+
+  <p style={{ fontSize: '14px', color: '#666', textAlign: 'center', maxWidth: '500px' }}>
+    Scannen Sie den entsprechenden QR-Code mit Ihrem Smartphone oder klicken Sie auf die Store-Buttons, um die Tennistastic App herunterzuladen.
+  </p>
+
+</div>
+
+## Systemanforderungen
+
+Die Mobile App funktioniert optimal mit den folgenden Browsern:
+
+- Android (Version 14+)
+- IOS (Version 15+)
+
+
+## Erste Schritte
+
+1. Laden Sie die Mobile App aus Ihrem App store herunter
+2. Melden Sie sich mit Ihren Tennistastic-Zugangsdaten an
+3. Erkunden Sie die verschiedenen Funktionen über das Hauptmenü
+
+---
+
+Bei Fragen oder Problemen mit der Mobile App können Sie unseren Support kontaktieren oder die detaillierten Anleitungen in den entsprechenden Abschnitten dieser Dokumentation konsultieren.
